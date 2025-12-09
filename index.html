@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login de Usuário</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        
+        <div class="image-box">
+            <img src="img/img1.jpg"  class="illustration2">
+        </div>
+        
+        <header>
+            <h1>Bem-vindo!</h1>
+            <p>Faça login para acessar sua conta.</p><br>
+        </header>
+        
+        <form id="login-form">
+            
+            <div class="form-group">
+                <label for="email">E-mail ou Usuário</label>
+                <div class="input-container">
+                    <i class="fas fa-user icon"></i>
+                    <input type="email" id="email" name="email" required placeholder="Seu e-mail ou nome de usuário">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="senha">Senha</label>
+                <div class="input-container">
+                    <i class="fas fa-lock icon"></i>
+                    <input type="password" id="senha" name="senha" required placeholder="Sua senha">
+                </div>
+                
+            </div>
+
+            <button type="submit">
+                <i class="fas fa-sign-in-alt"></i> Entrar
+            </button>
+            
+            <p class="register-link">
+                Ainda não tem conta? <a href="cadastro.html">Cadastre-se aqui.</a>
+            </p>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
